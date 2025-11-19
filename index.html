@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prova de Matemática - Operações com Decimais</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 15px;
+            line-height: 1.4;
+            font-size: 14px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 10px;
+        }
+        .student-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+        }
+        .student-name {
+            font-weight: bold;
+            text-decoration: underline;
+        }
+        .questions-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+        .question {
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 3px;
+            page-break-inside: avoid;
+            min-height: 120px;
+        }
+        .question-number {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .answer-space {
+            margin-top: 8px;
+            height: 20px;
+            border-bottom: 1px solid #999;
+        }
+        .page-break {
+            page-break-before: always;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px solid #333;
+        }
+        .solution {
+            margin: 15px 0;
+            padding: 10px;
+            background-color: #f5f5f5;
+            border-radius: 5px;
+        }
+        .answer-key {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #e8f4f8;
+            border-radius: 5px;
+        }
+        @media print {
+            body {
+                padding: 10px;
+                font-size: 12px;
+            }
+            .question {
+                border: 1px solid #000;
+            }
+            .page-break {
+                margin-top: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- PROVA -->
+    <div class="header">
+        <h1 style="margin: 0; font-size: 20px;">Prova de Matemática</h1>
+        <h2 style="margin: 5px 0; font-size: 16px;">Operações com Números Decimais</h2>
+    </div>
+
+    <div class="student-info">
+        <div>
+            <span class="student-name">_________________________________________</span><br>
+            Nome do Aluno
+        </div>
+        <div>
+            <span class="student-name">___________________</span><br>
+            Data
+        </div>
+    </div>
+
+    <div class="questions-container">
+        <!-- Questão 1 -->
+        <div class="question">
+            <div class="question-number">Questão 1:</div>
+            <p>Converta 3,75 metros para centímetros.</p>
+            <div class="answer-space"></div>
+        </div>
+
+        <!-- Questão 2 -->
+        <div class="question">
+            <div class="question-number">Questão 2:</div>
+            <p>Calcule: 4,8 × 2,5</p>
+            <div class="answer-space"></div>
+        </div>
+
+        <!-- Questão 3 -->
+        <div class="question">
+            <div class="question-number">Questão 3:</div>
+            <p>Divida: 15,6 ÷ 3</p>
+            <div class="answer-space"></div>
+        </div>
+
+        <!-- Questão 4 -->
+        <div class="question">
+            <div class="question-number">Questão 4:</div>
+            <p>Uma fita de 12,4 metros foi dividida em 4 partes iguais. Quantos metros tem cada parte?</p>
+            <div class="answer-space"></div>
+        </div>
+
+        <!-- Questão 5 -->
+        <div class="question">
+            <div class="question-number">Questão 5:</div>
+            <p>Multiplique: 7,25 × 0,4</p>
+            <div class="answer-space"></div>
+        </div>
+
+        <!-- Questão 6 -->
+        <div class="question">
+            <div class="question-number">Questão 6:</div>
+            <p>Converta 245 centímetros para metros.</p>
+            <div class="answer-space"></div>
+        </div>
+
+        <!-- Questão 7 -->
+        <div class="question">
+            <div class="question-number">Questão 7:</div>
+            <p>Calcule: 18,9 ÷ 2,1</p>
+            <div class="answer-space"></div>
+        </div>
+
+        <!-- Questão 8 -->
+        <div class="question">
+            <div class="question-number">Questão 8:</div>
+            <p>Um pedaço de madeira mede 2,35 metros. Se cortarmos 0,85 metros, quanto sobra?</p>
+            <div class="answer-space"></div>
+        </div>
+
+        <!-- Questão 9 -->
+        <div class="question">
+            <div class="question-number">Questão 9:</div>
+            <p>Multiplique: 5,6 × 3,75</p>
+            <div class="answer-space"></div>
+        </div>
+
+        <!-- Questão 10 -->
+        <div class="question">
+            <div class="question-number">Questão 10:</div>
+            <p>Divida: 27,3 ÷ 1,3</p>
+            <div class="answer-space"></div>
+        </div>
+    </div>
+
+    <!-- RESOLUÇÕES PASSO A PASSO -->
+    <div class="page-break">
+        <div class="header">
+            <h1 style="margin: 0; font-size: 20px;">Resoluções Passo a Passo</h1>
+        </div>
+
+        <!-- Resolução Questão 1 -->
+        <div class="solution">
+            <div class="question-number">Questão 1: Converta 3,75 metros para centímetros.</div>
+            <p><strong>Resolução:</strong></p>
+            <p>Sabemos que 1 metro = 100 centímetros</p>
+            <p>Então: 3,75 m × 100 = 375 cm</p>
+            <p><strong>Resposta: 375 cm</strong></p>
+        </div>
+
+        <!-- Resolução Questão 2 -->
+        <div class="solution">
+            <div class="question-number">Questão 2: Calcule: 4,8 × 2,5</div>
+            <p><strong>Resolução:</strong></p>
+            <p>Primeiro multiplicamos como se não houvesse vírgulas: 48 × 25 = 1200</p>
+            <p>4,8 tem 1 casa decimal e 2,5 tem 1 casa decimal, totalizando 2 casas decimais</p>
+            <p>Portanto: 1200 com 2 casas decimais = 12,00 = 12</p>
+            <p><strong>Resposta: 12</strong></p>
+        </div>
+
+        <!-- Resolução Questão 3 -->
+        <div class="solution">
+            <div class="question-number">Questão 3: Divida: 15,6 ÷ 3</div>
+            <p><strong>Resolução:</strong></p>
+            <p>Dividimos a parte inteira: 15 ÷ 3 = 5</p>
+            <p>Dividimos a parte decimal: 0,6 ÷ 3 = 0,2</p>
+            <p>Somando: 5 + 0,2 = 5,2</p>
+            <p><strong>Resposta: 5,2</strong></p>
+        </div>
+
+        <!-- Resolução Questão 4 -->
+        <div class="solution">
+            <div class="question-number">Questão 4: Uma fita de 12,4 metros foi dividida em 4 partes iguais. Quantos metros tem cada parte?</div>
+            <p><strong>Resolução:</strong></p>
+            <p>Para dividir igualmente: 12,4 ÷ 4</p>
+            <p>12 ÷ 4 = 3</p>
+            <p>0,4 ÷ 4 = 0,1</p>
+            <p>3 + 0,1 = 3,1</p>
+            <p><strong>Resposta: 3,1 metros</strong></p>
+        </div>
+
+        <!-- Resolução Questão 5 -->
+        <div class="solution">
+            <div class="question-number">Questão 5: Multiplique: 7,25 × 0,4</div>
+            <p><strong>Resolução:</strong></p>
+            <p>Primeiro multiplicamos: 725 × 4 = 2900</p>
+            <p>7,25 tem 2 casas decimais e 0,4 tem 1 casa decimal, totalizando 3 casas decimais</p>
+            <p>Portanto: 2900 com 3 casas decimais = 2,900 = 2,9</p>
+            <p><strong>Resposta: 2,9</strong></p>
+        </div>
+
+        <!-- Resolução Questão 6 -->
+        <div class="solution">
+            <div class="question-number">Questão 6: Converta 245 centímetros para metros.</div>
+            <p><strong>Resolução:</strong></p>
+            <p>Sabemos que 1 metro = 100 centímetros</p>
+            <p>Então: 245 cm ÷ 100 = 2,45 m</p>
+            <p><strong>Resposta: 2,45 m</strong></p>
+        </div>
+
+        <!-- Resolução Questão 7 -->
+        <div class="solution">
+            <div class="question-number">Questão 7: Calcule: 18,9 ÷ 2,1</div>
+            <p><strong>Resolução:</strong></p>
+            <p>Para facilitar, multiplicamos ambos os números por 10 para eliminar as vírgulas:</p>
+            <p>18,9 × 10 = 189 e 2,1 × 10 = 21</p>
+            <p>Agora temos: 189 ÷ 21 = 9</p>
+            <p><strong>Resposta: 9</strong></p>
+        </div>
+
+        <!-- Resolução Questão 8 -->
+        <div class="solution">
+            <div class="question-number">Questão 8: Um pedaço de madeira mede 2,35 metros. Se cortarmos 0,85 metros, quanto sobra?</div>
+            <p><strong>Resolução:</strong></p>
+            <p>Subtraímos: 2,35 - 0,85</p>
+            <p>Parte decimal: 0,35 - 0,85 (não é possível, então "pegamos emprestado" da parte inteira)</p>
+            <p>2,35 = 1 + 1,35</p>
+            <p>1,35 - 0,85 = 0,50</p>
+            <p>1 + 0,50 = 1,50</p>
+            <p><strong>Resposta: 1,50 metros</strong></p>
+        </div>
+
+        <!-- Resolução Questão 9 -->
+        <div class="solution">
+            <div class="question-number">Questão 9: Multiplique: 5,6 × 3,75</div>
+            <p><strong>Resolução:</strong></p>
+            <p>Primeiro multiplicamos: 56 × 375 = 21000</p>
+            <p>5,6 tem 1 casa decimal e 3,75 tem 2 casas decimais, totalizando 3 casas decimais</p>
+            <p>Portanto: 21000 com 3 casas decimais = 21,000 = 21</p>
+            <p><strong>Resposta: 21</strong></p>
+        </div>
+
+        <!-- Resolução Questão 10 -->
+        <div class="solution">
+            <div class="question-number">Questão 10: Divida: 27,3 ÷ 1,3</div>
+            <p><strong>Resolução:</strong></p>
+            <p>Para facilitar, multiplicamos ambos os números por 10 para eliminar as vírgulas:</p>
+            <p>27,3 × 10 = 273 e 1,3 × 10 = 13</p>
+            <p>Agora temos: 273 ÷ 13 = 21</p>
+            <p><strong>Resposta: 21</strong></p>
+        </div>
+
+        <!-- GABARITO -->
+        <div class="answer-key">
+            <h2>Gabarito</h2>
+            <p><strong>Questão 1:</strong> 375 cm</p>
+            <p><strong>Questão 2:</strong> 12</p>
+            <p><strong>Questão 3:</strong> 5,2</p>
+            <p><strong>Questão 4:</strong> 3,1 metros</p>
+            <p><strong>Questão 5:</strong> 2,9</p>
+            <p><strong>Questão 6:</strong> 2,45 m</p>
+            <p><strong>Questão 7:</strong> 9</p>
+            <p><strong>Questão 8:</strong> 1,50 metros</p>
+            <p><strong>Questão 9:</strong> 21</p>
+            <p><strong>Questão 10:</strong> 21</p>
+        </div>
+    </div>
+
+</body>
+</html>
